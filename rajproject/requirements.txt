@@ -1,0 +1,14 @@
+chromadb
+rank-bm25
+sentence-transformers
+pymupdf
+beautifulsoup4
+google-genai>=3.5.0
+groq
+python-dotenv
+fastapi
+uvicorn
+python-multipart
+streamlit
+requests
+pytest
